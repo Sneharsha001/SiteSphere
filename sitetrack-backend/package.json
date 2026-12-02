@@ -1,12 +1,12 @@
 {
   "name": "sitetrack-backend",
   "version": "1.0.0",
-  "description": "SiteTrack — Civil Engineering Site Progress Portal API",
+  "description": "SiteTrack \u2014 Civil Engineering Site Progress Portal API",
   "main": "dist/index.js",
   "scripts": {
-    "dev": "nodemon",
-    "build": "tsc",
-    "start": "node dist/index.js",
+    "dev": "node init && nodemon",
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.js",
     "typecheck": "tsc --noEmit",
     "seed": "tsx src/scripts/seedAdmin.ts",
     "seed:engineer": "tsx src/scripts/seedTestEngineer.ts",
@@ -18,7 +18,6 @@
     "db:restore": "tsx src/scripts/restoreDb.ts",
     "test": "vitest run"
   },
-
   "keywords": [
     "express",
     "typescript",
